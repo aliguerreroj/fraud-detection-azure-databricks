@@ -152,4 +152,4 @@ Se utilizó **PaySim**, un dataset sintético generado con simulación basada en
 
 **Ali Guerrero**
 Data Engineer · Azure Databricks
-[LinkedIn](https://linkedin.com/in/tu-perfil) · [GitHub](https://github.com/tu-usuario)
+[LinkedIn](www.linkedin.com/in/aliguerrero-data) · [GitHub](https://github.com/aliguerreroj)
